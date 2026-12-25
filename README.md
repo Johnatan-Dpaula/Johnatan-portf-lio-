@@ -4,6 +4,7 @@
 
 [![Instagram](https://img.shields.io/badge/Instagram-%40johnatandpaula-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/johnatandpaula/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Or%C3%A7amentos-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5519991945750)
+[![Perfil no GitHub](https://img.shields.io/badge/GitHub-%40Johnatan--Dpaula-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Johnatan-Dpaula)
 
 </div>
 
